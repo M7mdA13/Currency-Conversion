@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to right, black, white);
+}
+.icon:hover {
+  cursor: pointer;
+  transform: scale(0.8);
+}
+.icon {
+  transition: transform 0.3s ease-in-out;
+}
+.converter-box {
+  width: 400px;
+  background: linear-gradient(to bottom, black, rgb(1, 87, 87));
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exchange Rate</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body style="font-family: Comic Sans MS">
+    <header
+      class="bg-black text-warning p-3 mb-4 d-flex justify-content-around align-items-center"
+    >
+      <img
+        src="https://exchanger-nine.vercel.app/images/nav-banner.png"
+        class="rounded icon"
+        width="8%"
+      />
+      <h1 class="m-1 fs-4">Currency-Converter</h1>
+    </header>
+
+    <main class="d-flex justify-content-center align-items-center vh-100">
+      <div class="converter-box text-white p-4 rounded shadow-lg">
+        <h3 class="mb-3">Amount</h3>
+        <p class="text-muted">1 By Default</p>
+
+        <input
+          type="number"
+          id="amount"
+          class="form-control mb-3"
+          value="1"
+          min="1"
+        />
+
+        <div class="d-flex align-items-center mb-3">
+          <img
+            id="flag-from"
+            src="https://flagsapi.com/AE/shiny/32.png"
+            class="me-2 country-flag-from"
+          />
+          <select id="fromCurrency" class="form-select"></select>
+          <button id="swap" class="btn btn-outline-primary ms-2">⟷</button>
+        </div>
+
+        <div class="d-flex align-items-center mb-3">
+          <img
+            id="flag-to"
+            src="https://flagsapi.com/AE/shiny/32.png"
+            class="me-2 country-flag-to"
+          />
+          <select id="toCurrency" class="form-select"></select>
+        </div>
+
+        <button id="convert" class="btn btn-dark w-100 mb-3">Convert</button>
+
+        <h4 id="result" class="text-center fw-bold">1 AED = 1 AED</h4>
+      </div>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
